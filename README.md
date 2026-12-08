@@ -7,7 +7,7 @@ HELLO I AM [@ARX-0](https://github.com/ARX-0)
 
 
 
-I’m working in RTL coding FPGA/ GDSII design and VLSI design
+I’m working in RTL coding ,FPGA bringup and VLSI design.
 
 I DO IT FOR THE LOVE OF THE GAME
 
